@@ -1,0 +1,3 @@
+Nome: Mesa | preço total: 89.9
+Nome: Tenis Nike | preço total: 6460.0
+Nome: carro | preço total: 62902.56
